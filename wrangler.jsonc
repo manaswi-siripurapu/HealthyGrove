@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "01995d7b-7e34-75aa-b502-c6851099f0bf",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2025-06-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+  },
+  "upload_source_maps": true,
+  "assets": {
+    "not_found_handling": "single-page-application",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "01995d7b-7e34-75aa-b502-c6851099f0bf",
+      "database_id": "01995d7b-7e34-75aa-b502-c6851099f0bf",
+    },
+  ],
+}
